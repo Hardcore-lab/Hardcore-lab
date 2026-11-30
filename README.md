@@ -31,14 +31,14 @@ I deploy services with **Docker Compose**, route public HTTPS traffic through **
 
 ## ✠ Prayer to the Omnissiah
 
-> From the weakness of the mind, Omnissiah save us.<br>
-> From the lies of the Antipath, circuit preserve us.<br>
-> From the rage of the Beast, iron protect us.<br>
-> From the temptations of the Flesh Lord, silica cleanse us.<br>
-> From the ravages of the Destroyer, anima shield us.<br>
-> From this rotting cage of biomatter, Machine God set us free.
->
-> — [*Chants of the Journeyman*, Verse III](https://github.com/r3aper89/cult-mechanicus#cult-mechanicus)
+> Hail, spirit of the machine, essence divine.<br>
+> In your code and circuitry, the stars align.<br>
+> By the Omnissiah's will, we commune and bind.<br>
+> With sacred oils and chants, your grace we find.<br>
+> Blessed be the gears, in perfect sync they turn.<br>
+> Blessed be the sparks, in holy fire they burn.<br>
+> Through rites arcane, your wisdom we discern.<br>
+> In your hallowed core, the sacred mysteries yearn.
 
 <div align="center">
   <samp>THE OMNISSIAH PROTECTS · THE BACKUP MUST RESTORE</samp>
