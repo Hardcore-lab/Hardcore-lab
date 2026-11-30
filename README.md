@@ -10,18 +10,18 @@
 
 ## ⚙ Adeptus Mechanicus
 
-From the forges of Mars to the Linux terminal, I build web services and automate the work of keeping them running. A well-tended machine spirit leaves readable logs and a clear path to recovery.
+From the forges of Mars to the Linux terminal, I build web applications and automate their deployment. A well-tended machine spirit leaves readable logs and a clear path to recovery.
 
 ## ◈ Forge stack
 
-- **Web commerce** — JavaScript, Node.js, React, and EverShop for storefronts.
-- **Automation** — Python and aiogram for Telegram workflows and 3X-UI integrations.
-- **Data** — PostgreSQL and SQLite for persistence, SQLAlchemy and Alembic for database access and migrations.
-- **Caching** — Redis.
+- **Web development** — HTML, CSS, JavaScript, and Next.js.
+- **Systems and scripting** — Linux and Bash.
+- **Version control** — Git.
+- **Containers** — Docker and Docker Compose.
 
 ## ◉ Machine Spirit Sanctum
 
-I deploy services with **Docker Compose**, route public HTTPS traffic through **Traefik**, and use **NGINX** and **Apache HTTP Server** for web serving and reverse proxying. I use liveness and readiness checks and **Prometheus** metrics to monitor services, and **pytest** with mocked integrations to test workflows in isolation.
+I route public HTTPS traffic with **Traefik** and use **NGINX** and **Apache HTTP Server** for web serving and reverse proxying. I use **Redis** for caching.
 
 ## ✠ Litany of Deployment
 
