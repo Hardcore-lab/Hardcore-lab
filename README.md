@@ -1,9 +1,9 @@
 <div align="center">
   <img src="assets/forge-cover.webp" alt="Cult Mechanicus — a bronze skull set in a cog above the furnaces of a gothic forge" width="100%">
   <br><br>
-  <samp>⋮ NOOSPHERIC UPLINK · FORGE WORLD MARS ⋮</samp>
-  <br><br>
-  <a href="https://github.com/Hardcore-lab/Hardcore-lab/issues/new"><b>📡 Open a vox channel</b></a>
+  <a href="https://github.com/Hardcore-lab/Hardcore-lab/issues/new">
+    <img src="assets/vox-terminal.webp" alt="Forge World — Open a vox channel (create a GitHub issue)" width="440">
+  </a>
 </div>
 
 ---
