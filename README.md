@@ -18,10 +18,12 @@ From the forges of Mars to the Linux terminal, I build web applications and auto
 - **Systems and scripting** — Linux and Bash.
 - **Version control** — Git.
 - **Containers** — Docker and Docker Compose.
+- **Web serving and traffic routing** — NGINX and Apache HTTP Server for web serving and reverse proxying, Traefik for HTTPS routing.
+- **Caching** — Redis.
 
 ## ◉ Machine Spirit Sanctum
 
-I route public HTTPS traffic with **Traefik** and use **NGINX** and **Apache HTTP Server** for web serving and reverse proxying. I use **Redis** for caching.
+I keep deployment steps in Git and script the ones I repeat. When a service fails, I want to be able to trace the fault, see what changed, and roll back safely.
 
 ## ✠ Litany of Deployment
 
