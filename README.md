@@ -1,36 +1,41 @@
 <div align="center">
-  <img src="assets/forge-cover.webp" alt="Hardcore Lab — a bronze skull set in a cog above the furnaces of a gothic forge" width="100%">
+  <img src="assets/forge-cover.webp" alt="Cult Mechanicus — a bronze skull set in a cog above the furnaces of a gothic forge" width="100%">
   <br><br>
-  <samp>✦ INCOMING TRANSMISSION · ADEPTUS ASTARTES ✦</samp>
+  <samp>⋮ NOOSPHERIC UPLINK · FORGE WORLD MARS ⋮</samp>
   <br><br>
-  <em>“In the grim darkness of production, logs, backups, and common sense endure.”</em>
-  <br><br>
-  <a href="https://github.com/Hardcore-lab?tab=repositories"><b>⚔ Explore the archives</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Hardcore-lab/Hardcore-lab/issues/new"><b>📡 Send a signal</b></a>
+  <a href="https://github.com/Hardcore-lab/Hardcore-lab/issues/new"><b>📡 Open a vox channel</b></a>
 </div>
 
 ---
 
-## ✠ Operator dossier
+## ⚙ Adeptus Mechanicus
 
-I’m **Adeptus Astartes**. This is my digital archive for web development, Linux, automation, infrastructure, and security. I like untangling complex problems and building systems I can rely on in production.
+*By the will of the Omnissiah, the forge is lit.*
 
-## ⚙ Sectors of the forge
+I build e-commerce storefronts and automate subscription workflows, from payment handling to access provisioning.
 
-| Sector | What you'll find |
-| :--- | :--- |
-| 🏗 **Architecture** | Web projects, interfaces, and practical tools. |
-| ⚙️ **Machine Spirit** | Linux, servers, containers, and automation. |
-| 🛡 **Defense** | Security research and careful validation. |
-| ⚗️ **Experiments** | New ideas, AI tools, and prototypes. |
+## ◈ Forge stack
 
-## 🕯 Building litany
+- **Web commerce** — JavaScript, Node.js, React, and EverShop for storefronts.
+- **Automation** — Python and aiogram for Telegram workflows and 3X-UI integrations.
+- **Data** — PostgreSQL and SQLite for persistence, SQLAlchemy and Alembic for database access and migrations, and Redis for caching.
 
-> Untangle the chaos. Build the system. Check twice. Ship to production.
+## ◉ Machine Spirit Sanctum
+
+I deploy services with **Docker Compose** and route public HTTPS traffic through **Traefik**. I use liveness and readiness checks and **Prometheus** metrics to monitor services, and **pytest** with mocked integrations to test workflows in isolation.
+
+## ✠ Litany of Deployment
+
+> Read the logs. Verify the backup. Test the restoration.
+>
+> Only then awaken the machine spirit.
 
 <div align="center">
-  <samp>✠ FORGE · DEFEND · BUILD ✠</samp>
+  <samp>THE OMNISSIAH PROTECTS · THE BACKUP MUST RESTORE</samp>
   <br>
-  <sub>Unofficial profile styling inspired by grimdark science fiction.</sub>
+  <sub>Unofficial fan profile inspired by Warhammer 40,000.</sub>
+</div>
+
+<div align="center">
+  <img src="assets/forge-footer.webp" alt="A glowing ingot on an iron anvil beneath the arches of the forge" width="100%">
 </div>
