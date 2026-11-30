@@ -10,9 +10,7 @@
 
 ## ⚙ Adeptus Mechanicus
 
-*By the will of the Omnissiah, the forge is lit.*
-
-I build e-commerce storefronts and automate subscription workflows, from payment handling to access provisioning.
+From the forges of Mars to the Linux terminal, I build web services and automate the work of keeping them running. A well-tended machine spirit leaves readable logs and a clear path to recovery.
 
 ## ◈ Forge stack
 
