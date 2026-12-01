@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/forge-cover.webp" alt="Cult Mechanicus — a bronze skull set in a cog above the furnaces of a gothic forge" width="100%">
+  <img src="assets/mechanicus-forge-cover.webp" alt="Cult Mechanicus — a bronze skull set in a cog above the furnaces of a gothic forge" width="100%">
   <br><br>
   <a href="https://github.com/Hardcore-lab/Hardcore-lab/issues/new">
     <img src="assets/vox-terminal.webp" alt="Forge World — Open a vox channel (create a GitHub issue)" width="440">
@@ -49,5 +49,5 @@ I keep deployment steps in Git and script the ones I repeat. When a service fail
 </div>
 
 <div align="center">
-  <img src="assets/forge-footer.webp" alt="A glowing ingot on an iron anvil beneath the arches of the forge" width="100%">
+  <img src="assets/mechanicus-forge-footer.webp" alt="A glowing ingot on an iron anvil beneath the arches of the forge" width="100%">
 </div>
