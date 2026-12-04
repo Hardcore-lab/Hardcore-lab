@@ -19,7 +19,7 @@ From the forges of Mars to the Linux terminal, I build web applications and auto
 - **Version control** — Git.
 - **Containers** — Docker and Docker Compose.
 - **Web serving and traffic routing** — NGINX, Apache HTTP Server and Traefik for serving web applications, reverse proxying, and HTTPS.
-- **Database** — SQL, PostgreSQL, SQlite
+- **Database** — SQL, PostgreSQL, SQLite
 - **Caching** — Redis.
 
 ## ◉ Machine Spirit Sanctum
